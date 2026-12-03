@@ -1,0 +1,16 @@
+name: TwkBezierTemplate
+main:  com.twinkling.bezierTemplate.ui.bukkit.Main
+version: 1.1.6
+api-version: 1.13
+author: Twinkling
+depend: [WorldEdit]
+commands:
+  btGene:
+    usage: /btGene [anix_offset] [blocks_offset] [blocks_rate] [origin_x_offset] [origin_y_offset] [origin_z_offset] [--flags] [schematic_path]
+    description: generate bezier template.
+  bt:
+    usage: /bt <add|pull|stch|rev|cut|clr|sel|sel+|sel-|revsel|selall|clrsel|mv|mvto|shf|rm|rmo|undo|redo|clrhis>|rotate|scale|imp|exp|bzrls|info|snap|dsnap|offset|mark|er> [argvs]
+    description: bezier tools.
+  btReload:
+    usage: /btReload
+    description: reload bezier template config.

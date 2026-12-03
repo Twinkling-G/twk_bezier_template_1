@@ -1,0 +1,182 @@
+# TwkBezierTemplate Plugin by HuangCong(Twinkling)
+max_history_depth: 32 #>=0
+draw_interval: 12 #tick, >0
+bzr_directory:
+info_directory:
+schematic_directory:
+
+terminator_block: BARRIER
+pen_tool: IRON_INGOT
+move_tool: GOLD_INGOT
+select_tool: BRICK
+mark_tool: NETHER_BRICK
+
+pattern:
+  #color number is integer from 0 to 255
+  mark:
+    particle: DRAGON_BREATH
+    cycle: 1 #>0
+    # color:
+    #   r: 255
+    #   g: 255
+    #   b: 255
+
+  focus:
+    particle: FLAME
+    cycle: 1 #>0
+    # color:
+    #   r: 255
+    #   g: 255
+    #   b: 255
+
+  anchor:
+    particle: DRAGON_BREATH
+    cycle: 1 #>0
+    # color:
+    #   r: 0
+    #   g: 255
+    #   b: 0
+    
+
+  handle0:
+    particle: DRAGON_BREATH
+    cycle: 1 #>0
+    # color:
+    #   r: 0
+    #   g: 255
+    #   b: 0
+    
+
+  handle1:
+    particle: DRAGON_BREATH
+    cycle: 1 #>0
+    # color:
+    #   r: 0
+    #   g: 255
+    #   b: 0
+    
+
+  handle0_line:
+    particle: REDSTONE
+    cycle: 2 #>0
+    point_offset: 0
+    point_interval: 0.5 #>0
+    color: 
+      r: 255
+      g: 204
+      b: 77
+    
+
+  handle1_line:
+    particle: REDSTONE
+    cycle: 2 #>0
+    point_offset: 0
+    point_interval: 0.5 #>0
+    color:
+      r: 255
+      g: 130
+      b: 130
+    
+
+  bezier:
+    particle: END_ROD
+    cycle: 5 #>0
+    max_point_interval: 1 #>0
+    # color:
+    #   r: 255
+    #   g: 0
+    #   b: 255
+    
+
+#  particle_list
+#    EXPLOSION_NORMAL,
+#    EXPLOSION_LARGE,
+#    EXPLOSION_HUGE,
+#    FIREWORKS_SPARK,
+#    WATER_BUBBLE,
+#    WATER_SPLASH,
+#    WATER_WAKE,
+#    SUSPENDED,
+#    SUSPENDED_DEPTH,
+#    CRIT,
+#    CRIT_MAGIC,
+#    SMOKE_NORMAL,
+#    SMOKE_LARGE,
+#    SPELL,
+#    SPELL_INSTANT,
+#    SPELL_MOB,
+#    SPELL_MOB_AMBIENT,
+#    SPELL_WITCH,
+#    DRIP_WATER,
+#    DRIP_LAVA,
+#    VILLAGER_ANGRY,
+#    VILLAGER_HAPPY,
+#    TOWN_AURA,
+#    NOTE,
+#    PORTAL,
+#    ENCHANTMENT_TABLE,
+#    FLAME,
+#    LAVA,
+#    CLOUD,
+#    REDSTONE,
+#    SNOWBALL,
+#    SNOW_SHOVEL,
+#    SLIME,
+#    HEART,
+#    WATER_DROP,
+#    MOB_APPEARANCE,
+#    DRAGON_BREATH,
+#    END_ROD,
+#    DAMAGE_INDICATOR,
+#    SWEEP_ATTACK,
+#    TOTEM,
+#    SPIT,
+#    SQUID_INK,
+#    BUBBLE_POP,
+#    CURRENT_DOWN,
+#    BUBBLE_COLUMN_UP,
+#    NAUTILUS,
+#    DOLPHIN,
+#    SNEEZE,
+#    CAMPFIRE_COSY_SMOKE,
+#    CAMPFIRE_SIGNAL_SMOKE,
+#    COMPOSTER,
+#    FLASH,
+#    FALLING_LAVA,
+#    LANDING_LAVA,
+#    FALLING_WATER,
+#    DRIPPING_HONEY,
+#    FALLING_HONEY,
+#    LANDING_HONEY,
+#    FALLING_NECTAR,
+#    SOUL_FIRE_FLAME,
+#    ASH,
+#    CRIMSON_SPORE,
+#    WARPED_SPORE,
+#    SOUL,
+#    DRIPPING_OBSIDIAN_TEAR,
+#    FALLING_OBSIDIAN_TEAR,
+#    LANDING_OBSIDIAN_TEAR,
+#    REVERSE_PORTAL,
+#    WHITE_ASH,
+#    FALLING_SPORE_BLOSSOM,
+#    SPORE_BLOSSOM_AIR,
+#    SMALL_FLAME,
+#    SNOWFLAKE,
+#    DRIPPING_DRIPSTONE_LAVA,
+#    FALLING_DRIPSTONE_LAVA,
+#    DRIPPING_DRIPSTONE_WATER,
+#    FALLING_DRIPSTONE_WATER,
+#    GLOW_SQUID_INK,
+#    GLOW,
+#    WAX_ON,
+#    WAX_OFF,
+#    ELECTRIC_SPARK,
+#    SCRAPE,
+#    SONIC_BOOM,
+#    SCULK_SOUL,
+#    SCULK_CHARGE,
+#    SCULK_CHARGE_POP,
+#    DRIPPING_CHERRY_LEAVES,
+#    FALLING_CHERRY_LEAVES,
+#    LANDING_CHERRY_LEAVES,
